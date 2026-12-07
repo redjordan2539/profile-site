@@ -1,0 +1,285 @@
+:root {
+  --ctp-crust: #181926;
+  --ctp-mantle: #1e2030;
+  --ctp-base: #24273a;
+  --ctp-surface0: #363a4f;
+  --ctp-surface1: #494d64;
+  --ctp-surface2: #5b6078;
+  --ctp-overlay0: #6e738d;
+  --ctp-overlay1: #8087a2;
+  --ctp-overlay2: #939ab7;
+  --ctp-subtext0: #a5adcb;
+  --ctp-subtext1: #b8c0e0;
+  --ctp-text: #cad3f5;
+
+  --ctp-rosewater: #f4dbd6;
+  --ctp-flamingo: #f0c6c6;
+  --ctp-pink: #f5bde6;
+  --ctp-mauve: #c6a0f6;
+  --ctp-red: #ed8796;
+  --ctp-maroon: #ee99a0;
+  --ctp-peach: #f5a97f;
+  --ctp-yellow: #eed49f;
+  --ctp-green: #a6da95;
+  --ctp-teal: #8bd5ca;
+  --ctp-sky: #91d7e3;
+  --ctp-sapphire: #7dc4e4;
+  --ctp-blue: #8aadf4;
+  --ctp-lavender: #b7bdf8;
+
+  --bg-page: var(--ctp-base);
+  --bg-surface: var(--ctp-mantle);
+  --bg-card: var(--ctp-surface0);
+  --border-subtle: var(--ctp-surface1);
+  --text-primary: var(--ctp-text);
+  --text-secondary: var(--ctp-subtext1);
+  --text-muted: var(--ctp-subtext0);
+  --accent-primary: var(--ctp-blue);
+  --accent-secondary: var(--ctp-mauve);
+  --accent-highlight: var(--ctp-peach);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  background-color: var(--bg-page);
+  margin: 0;
+  padding: 5px;
+  font-family: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+button,
+input,
+select,
+textarea,
+summary {
+  font-family: inherit;
+}
+
+.main-content {
+  color: var(--text-primary);
+  width: 100%;
+  max-width: 800px;
+  min-height: 100dvh;
+  margin: auto;
+  padding: 1rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: start;
+  gap: 1rem;
+}
+
+.card {
+  margin: 5px;
+  padding: 10px;
+  display: grid;
+  place-items: center;
+  border-style: solid;
+  border-width: 2px;
+  border-radius: 8px;
+  border-color: var(--ctp-blue);
+  background-color: var(--bg-surface);
+  text-align: center;
+}
+
+#resume-main-card {
+  border-color: var(--ctp-mauve);
+}
+
+.inner-card {
+  display: grid;
+  place-items: center;
+  margin: 5px;
+  padding: 5px;
+  text-align: center;
+}
+
+#name-card {
+  display: grid;
+  grid-template-columns: auto;
+  width: 100%;
+}
+
+#name-card * {
+  margin: 5px;
+}
+
+#name-card h1 {
+  font-size: 2.5rem;
+  color: var(--ctp-blue);
+}
+
+#name-card h3 {
+  color: var(--ctp-teal);
+}
+
+#name-card p {
+  font-size: 1.2rem;
+  color: var(--ctp-subtext1);
+}
+
+#resume-header h2 {
+  color: var(--ctp-mauve);
+}
+
+#contact-card {
+  display: grid;
+  grid-template-columns: 1fr;
+  column-gap: 25px;
+  row-gap: 25px;
+  width: 100%;
+}
+
+.subcard {
+  display: grid;
+  width: min(250px, 100%);
+  place-items: center;
+  border-style: solid;
+  border-width: 2px;
+  border-radius: 8px;
+  border-color: var(--ctp-sapphire);
+  min-height: 45px;
+  background-color: var(--ctp-surface0);
+}
+
+#email-section {
+  border-color: var(--ctp-peach);
+}
+
+#email-section a {
+  color: var(--ctp-peach);
+}
+
+#github-section {
+  border-color: var(--ctp-mauve);
+}
+
+#github-section a {
+  color: var(--ctp-mauve);
+}
+
+#linkedin-section {
+  border-color: var(--ctp-sapphire);
+}
+
+#linkedin-section a {
+  color: var(--ctp-sapphire);
+}
+
+#resume-download-section {
+  border-color: var(--ctp-green);
+  background-color: var(--ctp-surface1);
+}
+
+#resume-download-section a {
+  color: var(--ctp-green);
+  font-weight: 700;
+}
+
+#technical-skills-section {
+  border-color: var(--ctp-teal);
+}
+
+#experiance-section {
+  border-color: var(--ctp-yellow);
+}
+
+.subcard a,
+summary {
+  text-decoration: none;
+  color: var(--text-primary);
+  font-size: 1.2rem;
+  padding: 0.75rem 1rem;
+  width: 100%;
+  height: 100%;
+}
+
+.subcard:hover {
+  background-color: var(--ctp-surface1);
+}
+
+#resume-card {
+  display: grid;
+  grid-template-columns: 1fr;
+  column-gap: 25px;
+  row-gap: 25px;
+  width: 100%;
+}
+
+#resume-card details {
+  color: var(--text-primary);
+}
+
+#resume-card details[open] {
+  width: 100%;
+  max-width: 100%;
+  background-color: var(--ctp-surface0);
+}
+
+#resume-card summary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  max-width: 500px;
+}
+
+#resume-card summary::after {
+  content: "+";
+  font-size: 1.35rem;
+  font-weight: 800;
+  line-height: 1;
+  color: var(--ctp-green);
+}
+
+#resume-card details[open] > summary::after {
+  content: "−";
+  color: var(--ctp-red);
+}
+
+#resume-card summary:hover {
+  cursor: pointer;
+  color: var(--ctp-sky);
+}
+
+.section-details {
+  display: block;
+  justify-self: stretch;
+  width: 100%;
+  text-align: left;
+  padding: 0 1rem 1rem;
+}
+
+.section-details div {
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 2px solid var(--ctp-peach);
+}
+
+.section-details h3 {
+  color: var(--ctp-mauve);
+}
+
+.section-details h4 {
+  color: var(--ctp-yellow);
+}
+
+.section-details p {
+  color: var(--ctp-text);
+}
+
+.section-details h3,
+.section-details p {
+  margin: 0.35rem 0;
+}
+
+@media screen and (min-width: 740px) {
+  #contact-card {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
